@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#eef2ff"/>
+  <path d="M90 520c120-90 220-120 320-80s180 30 270-40 180-140 320-70" fill="none" stroke="#0d6efd" stroke-width="10" opacity="0.35"/>
+  <path d="M140 430c110-70 190-90 260-60s140 20 210-30 140-120 260-50" fill="none" stroke="#198754" stroke-width="10" opacity="0.35"/>
+  <circle cx="770" cy="315" r="18" fill="#0d6efd"/>
+  <circle cx="770" cy="315" r="42" fill="#0d6efd" opacity="0.18"/>
+  <text x="820" y="322" font-family="Inter,Arial" font-size="26" fill="#334155" font-weight="700">Demo HQ</text>
+</svg>

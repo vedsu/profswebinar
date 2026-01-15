@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6f42c1"/>
+      <stop offset="1" stop-color="#198754"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="48" fill="url(#g)"/>
+  <circle cx="980" cy="150" r="170" fill="rgba(255,255,255,0.14)"/>
+  <circle cx="1080" cy="260" r="140" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="1030" cy="380" r="210" fill="rgba(255,255,255,0.10)"/>
+  <rect x="28" y="28" width="1144" height="574" rx="36" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.18)"/>
+  <text x="28" y="120" font-family="Inter,Arial" font-size="52" fill="white" font-weight="800">
+    <tspan x="28" dy="0">Product Thinking: Build</tspan><tspan x="28" dy="24">Features Users Actually Want</tspan>
+  </text>
+  <text x="28" y="520" font-family="Inter,Arial" font-size="26" fill="rgba(255,255,255,0.92)" font-weight="600">
+    ProfsWebinar • Live Session • Q&amp;A
+  </text>
+  <text x="28" y="560" font-family="Inter,Arial" font-size="20" fill="rgba(255,255,255,0.85)">
+    Demo banner — replace with your design
+  </text>
+</svg>

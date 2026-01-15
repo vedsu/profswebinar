@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="40" fill="#f1f5ff"/>
+  <circle cx="96" cy="112" r="34" fill="#0d6efd" opacity="0.85"/>
+  <circle cx="168" cy="108" r="28" fill="#198754" opacity="0.78"/>
+  <path d="M44 210c8-38 36-58 52-58s44 20 52 58" fill="#0d6efd" opacity="0.55"/>
+  <path d="M124 210c6-30 30-48 44-48s38 18 44 48" fill="#198754" opacity="0.48"/>
+  <text x="128" y="46" text-anchor="middle" font-family="Inter,Arial" font-size="18" fill="#334155" font-weight="700">Our Speakers</text>
+</svg>

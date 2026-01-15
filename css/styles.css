@@ -1,0 +1,43 @@
+/* ProfsWebinar demo styles */
+:root{
+  --pw-hero: #f6f7ff;
+}
+
+html { scroll-behavior: smooth; }
+
+.topbar .btn { border-radius: 999px; }
+.navbar .btn { border-radius: 999px; }
+
+.hero{
+  background:
+    radial-gradient(1200px 600px at 10% 10%, rgba(13,110,253,.14), transparent 60%),
+    radial-gradient(1200px 600px at 90% 30%, rgba(25,135,84,.10), transparent 60%),
+    linear-gradient(180deg, var(--pw-hero), white);
+}
+
+.hero-card { border-radius: 1.25rem; }
+
+.dot{
+  display:inline-block;
+  width:10px;height:10px;
+  border-radius:999px;
+}
+
+.object-fit-cover { object-fit: cover; }
+
+.card-webinar .badge { border-radius: 999px; }
+.card-webinar .card-title { letter-spacing: -0.2px; }
+
+.card-speaker .speaker-img{
+  width:64px;height:64px;
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.section-title{
+  letter-spacing: -0.4px;
+}
+
+@media (max-width: 576px){
+  .topbar .btn { width: 100%; }
+}

@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProfsWebinar — Learn from Industry Experts</title>
+  <meta name="description" content="ProfsWebinar is a demo webinar brand website featuring upcoming webinars, speakers, and a contact form." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Bootstrap 5 (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
+
+  <!-- Top Bar -->
+  <div class="topbar py-2 border-bottom">
+    <div class="container d-flex flex-wrap gap-2 justify-content-between align-items-center small">
+      <div class="d-flex gap-3 align-items-center">
+        <span class="text-muted">profswebinar.com (demo)</span>
+        <span class="d-none d-md-inline text-muted">|</span>
+        <a class="link-secondary text-decoration-none" href="mailto:info@profswebinar.com">info@profswebinar.com</a>
+      </div>
+      <div class="d-flex gap-2 align-items-center">
+        <a class="btn btn-sm btn-outline-secondary" href="#webinars">Browse Webinars</a>
+        <a class="btn btn-sm btn-primary" href="#contact">Request a Callback</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <img src="assets/logo.svg" alt="ProfsWebinar logo" width="34" height="34">
+        <span class="fw-semibold">ProfsWebinar</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div id="navContent" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#webinars">Webinars</a></li>
+          <li class="nav-item"><a class="nav-link" href="#speakers">Speakers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary btn-sm" href="#webinars">Upcoming</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero py-5">
+    <div class="container py-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <span class="badge text-bg-light border mb-3">Live + On-demand • Expert-led</span>
+          <h1 class="display-5 fw-bold lh-sm">
+            Webinars that turn <span class="text-primary">curiosity</span> into <span class="text-primary">capability</span>.
+          </h1>
+          <p class="lead text-muted mt-3">
+            Discover practical sessions on product, marketing, AI, leadership and more — hosted by professionals with hands-on experience.
+          </p>
+
+          <div class="d-flex flex-wrap gap-2 mt-4">
+            <a class="btn btn-primary btn-lg" href="#webinars">Explore Webinars</a>
+            <a class="btn btn-outline-secondary btn-lg" href="#about">How it works</a>
+          </div>
+
+          <div class="d-flex flex-wrap gap-4 mt-4 small text-muted">
+            <div class="d-flex align-items-center gap-2">
+              <span class="dot bg-primary"></span> Curated speakers
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <span class="dot bg-success"></span> Certificates
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <span class="dot bg-warning"></span> Q&A + resources
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-card p-3 p-md-4 rounded-4 shadow-sm border bg-white">
+            <div class="d-flex align-items-center justify-content-between gap-3 mb-3">
+              <div>
+                <div class="fw-semibold">Next Live Webinar</div>
+                <div class="text-muted small" id="nextLiveMeta">Loading…</div>
+              </div>
+              <span class="badge text-bg-primary">Live</span>
+            </div>
+
+            <img class="img-fluid rounded-3 border" src="assets/hero-webinar.svg" alt="Webinar preview">
+
+            <div class="d-flex flex-wrap gap-2 align-items-center mt-3">
+              <button class="btn btn-primary" id="btnRegisterNext">Register</button>
+              <button class="btn btn-outline-secondary" id="btnViewSchedule">View Schedule</button>
+              <div class="ms-auto small text-muted">No payment • Demo site</div>
+            </div>
+
+            <hr class="my-4">
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="stat p-3 rounded-3 border">
+                  <div class="small text-muted">Avg. Rating</div>
+                  <div class="h4 mb-0">4.8/5</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat p-3 rounded-3 border">
+                  <div class="small text-muted">Learners</div>
+                  <div class="h4 mb-0">12k+</div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="py-5 bg-body-tertiary">
+    <div class="container py-3">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6 order-lg-2">
+          <h2 class="fw-bold">About ProfsWebinar</h2>
+          <p class="text-muted">
+            ProfsWebinar (profswebinar.com) is a demo brand website template for a webinar business. It includes upcoming webinars, featured speakers, and a contact form.
+          </p>
+
+          <div class="row g-3 mt-2">
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 border bg-white h-100">
+                <div class="fw-semibold">Live Sessions</div>
+                <div class="text-muted small">Join real-time workshops with Q&A and hands-on exercises.</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 border bg-white h-100">
+                <div class="fw-semibold">On-demand Library</div>
+                <div class="text-muted small">Access recordings and curated resources after the event.</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 border bg-white h-100">
+                <div class="fw-semibold">Certificates</div>
+                <div class="text-muted small">Get shareable certificates for select webinars.</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 border bg-white h-100">
+                <div class="fw-semibold">Community</div>
+                <div class="text-muted small">Stay connected with speakers and fellow learners.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 d-flex flex-wrap gap-2">
+            <a class="btn btn-primary" href="#webinars">See upcoming webinars</a>
+            <a class="btn btn-outline-secondary" href="#contact">Talk to us</a>
+          </div>
+        </div>
+
+        <div class="col-lg-6 order-lg-1">
+          <div class="p-3 p-md-4 rounded-4 shadow-sm border bg-white">
+            <div class="d-flex align-items-center gap-3">
+              <img class="rounded-3 border" src="assets/team.svg" alt="Team illustration" width="110" height="110">
+              <div>
+                <div class="fw-semibold">A webinar company template</div>
+                <div class="text-muted small">Designed with Bootstrap • Responsive • Easy to customize</div>
+              </div>
+            </div>
+
+            <hr class="my-4">
+            <div class="row g-3">
+              <div class="col-12">
+                <div class="small text-muted mb-1">What you get in this demo project</div>
+                <ul class="mb-0">
+                  <li>Responsive navbar + hero + sections</li>
+                  <li>Webinar listing with filters + modal details</li>
+                  <li>Speaker cards + quick view</li>
+                  <li>Contact form UI + basic validation</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="mt-3 small text-muted">
+              Tip: Replace the SVGs in <code>assets/</code> with your real images.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Webinars -->
+  <section id="webinars" class="py-5">
+    <div class="container py-3">
+      <div class="d-flex flex-wrap gap-3 align-items-end justify-content-between mb-4">
+        <div>
+          <h2 class="fw-bold mb-1">Upcoming Webinars</h2>
+          <p class="text-muted mb-0">Filter by topic and explore details.</p>
+        </div>
+
+        <div class="d-flex flex-wrap gap-2">
+          <select class="form-select" id="topicFilter" aria-label="Filter by topic">
+            <option value="all" selected>All topics</option>
+            <option value="ai">AI</option>
+            <option value="product">Product</option>
+            <option value="marketing">Marketing</option>
+            <option value="leadership">Leadership</option>
+          </select>
+
+          <input class="form-control" id="searchInput" type="search" placeholder="Search title or speaker…" aria-label="Search webinars">
+        </div>
+      </div>
+
+      <div id="webinarGrid" class="row g-3">
+        <!-- JS renders cards here -->
+      </div>
+
+      <div class="mt-4 p-3 p-md-4 rounded-4 border bg-body-tertiary">
+        <div class="row g-3 align-items-center">
+          <div class="col-md-8">
+            <div class="fw-semibold">Want a private session for your team?</div>
+            <div class="text-muted small">We can run custom webinars for onboarding, product training, or leadership workshops.</div>
+          </div>
+          <div class="col-md-4 text-md-end">
+            <a class="btn btn-primary" href="#contact">Request a quote</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Speakers -->
+  <section id="speakers" class="py-5 bg-body-tertiary">
+    <div class="container py-3">
+      <div class="d-flex flex-wrap gap-3 align-items-end justify-content-between mb-4">
+        <div>
+          <h2 class="fw-bold mb-1">Featured Speakers</h2>
+          <p class="text-muted mb-0">Meet the professionals hosting our sessions.</p>
+        </div>
+        <button class="btn btn-outline-secondary" id="btnRandomSpeaker">Show a random speaker</button>
+      </div>
+
+      <div id="speakerGrid" class="row g-3">
+        <!-- JS renders speaker cards here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5">
+    <div class="container py-3">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <h2 class="fw-bold">Contact Us</h2>
+          <p class="text-muted">
+            Have a question about a webinar, speaking, or partnerships? Send us a message. (This demo form does not actually send emails.)
+          </p>
+
+          <div class="p-3 p-md-4 rounded-4 border bg-body-tertiary">
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="name">Full name</label>
+                  <input class="form-control" id="name" required placeholder="Your name">
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="email">Email</label>
+                  <input class="form-control" id="email" type="email" required placeholder="you@company.com">
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="subject">Subject</label>
+                  <input class="form-control" id="subject" required placeholder="How can we help?">
+                  <div class="invalid-feedback">Please add a subject.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="message">Message</label>
+                  <textarea class="form-control" id="message" rows="4" required placeholder="Write your message…"></textarea>
+                  <div class="invalid-feedback">Please write a message.</div>
+                </div>
+                <div class="col-12 d-flex flex-wrap gap-2 align-items-center">
+                  <button class="btn btn-primary" type="submit">Send message</button>
+                  <span class="small text-muted">Email: <a class="link-secondary" href="mailto:info@profswebinar.com">info@profswebinar.com</a></span>
+                </div>
+              </div>
+            </form>
+
+            <div class="toast-container position-fixed bottom-0 end-0 p-3">
+              <div id="formToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+                <div class="toast-header">
+                  <strong class="me-auto">ProfsWebinar</strong>
+                  <small>Now</small>
+                  <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+                <div class="toast-body">
+                  Thanks! Your message was captured (demo). Connect SES / SMTP later to send real emails.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-3 small text-muted">
+            To use <code>user@profswebinar.com</code> emails later, set your domain’s MX records to Zoho/Google Workspace (as discussed).
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="p-3 p-md-4 rounded-4 shadow-sm border bg-white h-100">
+            <div class="d-flex align-items-center justify-content-between">
+              <div>
+                <div class="fw-semibold">Company Info</div>
+                <div class="text-muted small">Demo address and details</div>
+              </div>
+              <span class="badge text-bg-light border">Business hours</span>
+            </div>
+
+            <hr class="my-4">
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="small text-muted">Phone</div>
+                <div class="fw-semibold">+91 90000 00000</div>
+              </div>
+              <div class="col-md-6">
+                <div class="small text-muted">Support</div>
+                <div class="fw-semibold">support@profswebinar.com</div>
+              </div>
+              <div class="col-12">
+                <div class="small text-muted">Address</div>
+                <div class="fw-semibold">Demo HQ, Knowledge Park, India</div>
+              </div>
+            </div>
+
+            <hr class="my-4">
+
+            <div class="ratio ratio-16x9 rounded-3 overflow-hidden border">
+              <!-- Placeholder map (SVG) -->
+              <img src="assets/map.svg" alt="Map placeholder" class="w-100 h-100 object-fit-cover">
+            </div>
+
+            <div class="mt-3 d-flex flex-wrap gap-2">
+              <a class="btn btn-outline-secondary" href="#webinars">See webinars</a>
+              <a class="btn btn-primary" href="#home">Back to top</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-5 border-top bg-white">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="d-flex align-items-center gap-2">
+            <img src="assets/logo.svg" alt="ProfsWebinar" width="28" height="28">
+            <div class="fw-semibold">ProfsWebinar</div>
+          </div>
+          <p class="text-muted small mt-2 mb-0">
+            A responsive demo website template for a webinar company. Customize it for your own brand.
+          </p>
+        </div>
+
+        <div class="col-6 col-md-2">
+          <div class="fw-semibold mb-2">Company</div>
+          <ul class="list-unstyled small mb-0">
+            <li><a class="link-secondary text-decoration-none" href="#about">About</a></li>
+            <li><a class="link-secondary text-decoration-none" href="#webinars">Webinars</a></li>
+            <li><a class="link-secondary text-decoration-none" href="#speakers">Speakers</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-2">
+          <div class="fw-semibold mb-2">Support</div>
+          <ul class="list-unstyled small mb-0">
+            <li><a class="link-secondary text-decoration-none" href="#contact">Contact</a></li>
+            <li><a class="link-secondary text-decoration-none" href="#contact">Partnerships</a></li>
+            <li><a class="link-secondary text-decoration-none" href="#contact">Private sessions</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4">
+          <div class="fw-semibold mb-2">Newsletter</div>
+          <div class="text-muted small">Get updates about upcoming webinars (demo only).</div>
+          <div class="d-flex gap-2 mt-2">
+            <input class="form-control" id="newsletterEmail" type="email" placeholder="you@domain.com">
+            <button class="btn btn-primary" id="btnNewsletter">Join</button>
+          </div>
+          <div class="small text-muted mt-2" id="newsletterMsg"></div>
+        </div>
+      </div>
+
+      <hr class="my-4">
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 small text-muted">
+        <div>© <span id="year"></span> ProfsWebinar. All rights reserved.</div>
+        <div class="d-flex gap-3">
+          <a class="link-secondary text-decoration-none" href="#">Privacy</a>
+          <a class="link-secondary text-decoration-none" href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Webinar Modal -->
+  <div class="modal fade" id="webinarModal" tabindex="-1" aria-labelledby="webinarModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="webinarModalLabel">Webinar</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-5">
+              <img id="webinarModalImg" class="img-fluid rounded-3 border" alt="Webinar banner">
+            </div>
+            <div class="col-md-7">
+              <div class="text-muted small mb-1" id="webinarModalMeta"></div>
+              <p class="mb-2" id="webinarModalDesc"></p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge text-bg-light border" id="webinarModalTopic"></span>
+                <span class="badge text-bg-light border" id="webinarModalLevel"></span>
+                <span class="badge text-bg-light border" id="webinarModalDuration"></span>
+              </div>
+
+              <hr class="my-3">
+
+              <div class="fw-semibold">Speaker</div>
+              <div class="d-flex align-items-center gap-2 mt-2">
+                <img id="webinarModalSpeakerImg" class="rounded-circle border" width="44" height="44" alt="Speaker">
+                <div>
+                  <div class="fw-semibold" id="webinarModalSpeakerName"></div>
+                  <div class="small text-muted" id="webinarModalSpeakerTitle"></div>
+                </div>
+              </div>
+
+              <div class="alert alert-info mt-3 mb-0 small">
+                Demo action: clicking “Register” shows a success toast. Connect real registration later.
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+          <button class="btn btn-primary" id="webinarRegisterBtn">Register</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast for register -->
+  <div class="toast-container position-fixed bottom-0 start-0 p-3">
+    <div id="actionToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header">
+        <strong class="me-auto">ProfsWebinar</strong>
+        <small>Now</small>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+      <div class="toast-body" id="actionToastBody">Done.</div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/app.js"></script>
+</body>
+</html>
